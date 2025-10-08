@@ -1,0 +1,18 @@
+.img_wrapper {
+	position: relative;
+	background-color: transparent;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+}
+
+.img_wrapper img {
+	border-top-right-radius: 15px;
+	border-top-left-radius: 15px;
+	object-fit: contain;
+}
+
+.bg {
+	background-color: var(--white);
+}

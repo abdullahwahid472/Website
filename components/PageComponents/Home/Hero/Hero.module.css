@@ -1,0 +1,59 @@
+.iframe_wrapper {
+	width: 100%;
+	overflow: hidden;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+}
+
+.iframe {
+	height: 111vh;
+	background-color: #ffffff;
+}
+
+.hero_wrapper {
+	height: 700px;
+	display: flex;
+	align-items: center;
+}
+
+.video_card {
+	max-width: 600px;
+	padding: 3rem;
+	background-color: rgba(255, 255, 255, 0.5);
+	-webkit-backdrop-filter: blur(20px);
+	backdrop-filter: blur(20px);
+	position: relative;
+	z-index: 2;
+}
+
+.video_card h1 {
+	font-weight: 800;
+}
+
+.video_card p {
+	margin: 0.5rem 0;
+	font-weight: 400;
+	font-size: 22px;
+}
+
+.btn_wrapper {
+	display: flex;
+	align-content: center;
+}
+
+.btn_wrapper p {
+	margin: 0;
+}
+
+.a {
+	margin-top: 1rem;
+	margin-left: 1rem;
+}
+
+@media all and (max-width: 576px) {
+	.video_card {
+		padding: 1.5rem;
+	}
+}

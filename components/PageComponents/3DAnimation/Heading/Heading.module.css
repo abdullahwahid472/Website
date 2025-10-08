@@ -1,0 +1,9 @@
+
+.main_wrapper h1 {
+   font-weight: 700;
+}
+
+.main_wrapper p {
+   margin-top: .5rem;
+   font-weight: 500;
+}

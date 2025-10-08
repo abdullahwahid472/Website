@@ -1,0 +1,26 @@
+.radio_input {
+	display: flex;
+   align-items: center;
+   flex-wrap: wrap;
+
+}
+
+.radio_input p {
+	margin-right: 1rem;
+	padding: 0.75rem;
+	background-color: var(--white);
+	border-radius: 10px;
+	transition: all 0.3s ease-in-out;
+   margin-top: 1rem;
+}
+
+.radio_input p:hover {
+	background-color: var(--black);
+	color: var(--white);
+	cursor: pointer;
+}
+
+.active_tab {
+	background-color: var(--black) !important;
+	color: var(--white);
+}

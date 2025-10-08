@@ -1,0 +1,78 @@
+.work_wrapper {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	gap: 1.5rem;
+	position: relative;
+	z-index: 98;
+}
+
+.floating {
+	padding: 0 5%;
+	margin: 1rem 0;
+	position: sticky;
+	top: 80px;
+	z-index: 999999999;
+}
+
+.work {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+	position: relative;
+	cursor: zoom-in;
+	z-index: 9999;
+}
+
+.open {
+	cursor: pointer !important;
+}
+
+.work iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: black;
+	cursor: zoom-in !important;
+}
+
+@media all and (min-width: 1440px) {
+	.work_wrapper {
+		grid-template-columns: repeat(3, 1fr);
+		gap: 2rem;
+	}
+
+	.work:first-of-type {
+		grid-column: span 2;
+		width: 100%;
+	}
+
+	.work:nth-of-type(4) {
+		grid-column: span 2;
+	}
+}
+
+@media all and (max-width: 1440px) {
+	.work_wrapper {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1.5rem;
+	}
+
+	.work:nth-of-type(2),
+	.work:nth-of-type(3) {
+		grid-column: span 1;
+	}
+}
+
+@media all and (max-width: 768px) {
+	.work_wrapper {
+		grid-template-columns: 1fr;
+		gap: 1rem;
+	}
+
+	.work {
+		grid-column: span 1;
+		width: 100%;
+	}
+}

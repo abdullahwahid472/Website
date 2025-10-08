@@ -1,0 +1,31 @@
+.modal_wrapper {
+	position: fixed;
+	top: 0;
+	left: 0;
+	background-color: rgba(0, 0, 0, 0.5);
+	width: 100vw;
+	z-index: 99999;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.modal_wrapper svg {
+	position: absolute;
+	width: 40px;
+	top: 20px;
+	right: 50px;
+	cursor: pointer;
+   transition: all .3s ease-in-out;
+}
+
+.modal_wrapper svg:hover {
+	transform: rotate(90deg);
+}
+
+.video_wrapper {
+	width: 80vw;
+	height: 80vh;
+	overflow: hidden;
+}
